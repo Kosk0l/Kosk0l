@@ -3,7 +3,7 @@
 - backend developer
 
 ## Stats:
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Kosk0l&layout=compact&theme=dark)
+![Top Langs](https://github-readme-stats.vercel.app/api?username=Kosk0l&layout=compact&theme=dark)
 
 ## BackEnd:
 <p align="left">
