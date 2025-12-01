@@ -2,9 +2,6 @@
 - Scientific Research Institute of Rostech Corporation 
 - backend developer
 
-## Stats:
-![Top Langs](https://github-readme-stats.vercel.app/api?username=Kosk0l&layout=compact&theme=dark)
-
 ## BackEnd:
 <p align="left">
 <img alt="Go" title="Go" src="https://img.shields.io/badge/-Go-0D1117?style=for-the-badge&logo=go&logoColor=white"/>
