@@ -1,4 +1,4 @@
-![Backend Developer · Scientific Research Institute of Rostech Corporation](backend.svg)
+# Backend Developer —— Scientific Research Institute of Rostech Corporation
 
 ![Languages](https://img.shields.io/badge/Languages-12675F) ![Go](https://img.shields.io/badge/Go-192536?logo=go&logoColor=00D4EF) ![C++](https://img.shields.io/badge/C%2B%2B-192536?logo=cplusplus&logoColor=6EACFF) ![Kotlin](https://img.shields.io/badge/Kotlin-192536?logo=kotlin&logoColor=B38BFF) ![Java](https://img.shields.io/badge/Java-192536?logo=openjdk&logoColor=FF9B64) ![Python](https://img.shields.io/badge/Python-192536?logo=python&logoColor=FFD866)<br>
 ![Data / API](https://img.shields.io/badge/Data%20%2F%20API-12675F) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-192536?logo=postgresql&logoColor=87BEFF) ![MySQL](https://img.shields.io/badge/MySQL-192536?logo=mysql&logoColor=56C2FF) ![SQLite](https://img.shields.io/badge/SQLite-192536?logo=sqlite&logoColor=88D6FF) ![gRPC](https://img.shields.io/badge/gRPC-192536?color=223954) ![REST API](https://img.shields.io/badge/REST%20API-192536?color=223954)<br>
