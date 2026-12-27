@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="92" viewBox="0 0 510 92">
+<rect width="510" height="92" rx="10" fill="#121e30"/>
+<path stroke="#30455b" fill="none" d="M346 46h164M367 0l143 72M367 92l143-72M405 0l105 52M405 92l105-52"/>
+<g stroke="#56e4dc" stroke-linejoin="round" fill="#183c51">
+<path d="M408 61l36 18 36-18-36-18Z"/>
+<path d="M408 46l36 18 36-18-36-18Z"/>
+<path fill="#206579" d="M408 31l36 18 36-18-36-18Z"/>
+<path stroke-width="2.5" fill="none" d="M22 23l10 9-10 9m14 0h12m387-14 8 4-8 4m9 0h9"/>
+</g>
+<g font-family="Arial,sans-serif" fill="#f2f7ff">
+<text x="59" y="41" font-size="25" font-weight="bold">Backend Developer</text>
+<text x="21" y="69" font-size="14" fill="#c1d1e5">Scientific Research Institute of Rostech Corporation</text>
+</g></svg>
