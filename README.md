@@ -1,48 +1,6 @@
-## Work:
-- Scientific Research Institute of Rostech Corporation 
-- backend developer
+![Backend Developer · Scientific Research Institute of Rostech Corporation](backend.svg)
 
-## BackEnd:
-<p align="left">
-<img alt="Go" title="Go" src="https://img.shields.io/badge/-Go-0D1117?style=for-the-badge&logo=go&logoColor=white"/>
-<img alt="C++" title="C++" src="https://img.shields.io/badge/-C++-0D1117?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-<img alt="Kotlin" title="Kotlin" src="https://img.shields.io/badge/-Kotlin-0D1117?style=for-the-badge&logo=kotlin&logoColor=white"/>
-<img alt="Java" title="Java" src="https://img.shields.io/badge/-Java-0D1117?style=for-the-badge&logo=java&logoColor=white"/>
-<img alt="Python" title="Python" src="https://img.shields.io/badge/-Python-0D1117?style=for-the-badge&logo=python&logoColor=white"/>
-<img alt="PostgreSQL" title="PostgreSQL" src="https://img.shields.io/badge/-PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img alt="MySQL" title="MySQL" src="https://img.shields.io/badge/-MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img alt="SQLite" title="SQLite" src="https://img.shields.io/badge/-SQLite-0D1117?style=for-the-badge&logo=sqlite&logoColor=white"/>
-</p>
-
-<p align="left">
-<img alt="gRPC" title="gRPC" src="https://img.shields.io/badge/-gRPC-0D1117?style=for-the-badge&logo=grpc&logoColor=white"/>
-<img alt="REST API" title="REST API" src="https://img.shields.io/badge/-REST%20API-0D1117?style=for-the-badge&logo=webhook&logoColor=white"/>
-<img alt="CI/CD" title="CI/CD" src="https://img.shields.io/badge/-CI/CD-0D1117?style=for-the-badge&logo=githubactions&logoColor=white"/>
-<img alt="Linux" title="Linux" src="https://img.shields.io/badge/-Linux-0D1117?style=for-the-badge&logo=linux&logoColor=white"/>
-<img alt="Docker" title="Docker" src="https://img.shields.io/badge/-Docker-0D1117?style=for-the-badge&logo=docker&logoColor=white"/>
-<img alt="VSCode" title="VSCode" src="https://img.shields.io/badge/-Visual%20Studio%20Code-0D1117?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-<img alt="Git" title="Git" src="https://img.shields.io/badge/-Git-0D1117?style=for-the-badge&logo=git&labelColor=0D1117"/>
-</p>
-
-## UI:
-
-<img
-    alt="HTML"
-    title="HTML"
-    src="https://img.shields.io/badge/-HTML-0D1117?style=for-the-badge&logo=html5&labelColor=0D1117"
-/>
-<img
-    alt="CSS"
-    title="CSS"
-    src="https://img.shields.io/badge/-CSS-0D1117?style=for-the-badge&logo=CSS3&logoColor=1572B6&labelColor=0D1117"
-/>
-<img
-    alt="JS"
-    title="JS"
-    src="https://img.shields.io/badge/-JavaScript-0D1117?style=for-the-badge&logo=javascript&labelColor=0D1117&textColor=0D1117"
-/>
-<img
-    alt="React"
-    title="React"
-    src="https://img.shields.io/badge/-React.js-0D1117?style=for-the-badge&logo=react&labelColor=0D1117"
-/>
+![Languages](https://img.shields.io/badge/Languages-12675F) ![Go](https://img.shields.io/badge/Go-192536?logo=go&logoColor=00D4EF) ![C++](https://img.shields.io/badge/C%2B%2B-192536?logo=cplusplus&logoColor=6EACFF) ![Kotlin](https://img.shields.io/badge/Kotlin-192536?logo=kotlin&logoColor=B38BFF) ![Java](https://img.shields.io/badge/Java-192536?logo=openjdk&logoColor=FF9B64) ![Python](https://img.shields.io/badge/Python-192536?logo=python&logoColor=FFD866)<br>
+![Data / API](https://img.shields.io/badge/Data%20%2F%20API-12675F) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-192536?logo=postgresql&logoColor=87BEFF) ![MySQL](https://img.shields.io/badge/MySQL-192536?logo=mysql&logoColor=56C2FF) ![SQLite](https://img.shields.io/badge/SQLite-192536?logo=sqlite&logoColor=88D6FF) ![gRPC](https://img.shields.io/badge/gRPC-192536?color=223954) ![REST API](https://img.shields.io/badge/REST%20API-192536?color=223954)<br>
+![Tools & CI](https://img.shields.io/badge/Tools%20%26%20CI-12675F) ![Linux](https://img.shields.io/badge/Linux-192536?logo=linux&logoColor=FCC624) ![Docker](https://img.shields.io/badge/Docker-192536?logo=docker&logoColor=38BDF8) ![CI/CD](https://img.shields.io/badge/CI%2FCD-192536?logo=githubactions&logoColor=61ABFF) ![Git](https://img.shields.io/badge/Git-192536?logo=git&logoColor=FF7658) ![VS Code](https://img.shields.io/badge/VS%20Code-192536?color=223954)<br>
+![Web Stack](https://img.shields.io/badge/Web%20Stack-12675F) ![HTML](https://img.shields.io/badge/HTML-192536?logo=html5&logoColor=FF7955) ![CSS](https://img.shields.io/badge/CSS-192536?logo=css&logoColor=B794FF) ![JavaScript](https://img.shields.io/badge/JavaScript-192536?logo=javascript&logoColor=F7DF1E) ![React](https://img.shields.io/badge/React-192536?logo=react&logoColor=61DAFB)
